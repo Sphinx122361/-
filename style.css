@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: url("./purple-background.png") center / cover no-repeat fixed;
+    font-family: 'Playfair Display', serif;
+    color: #81758E;
+}
+
+.letter-content {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(60, 35, 85, 0.15);
+}
+
+#letterContent[hidden],
+#lockScreen[hidden] {
+    display: none;
+}
+
+.lock-container h1,
+h1 {
+    margin-bottom: 20px;
+    color: #7952A3;
+    font-size: 28px;
+}
+
+.lock-container p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+#password {
+    width: 100%;
+    max-width: 280px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #D8C8E8;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+#password:focus {
+    border-color: #7952A3;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 11px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #7952A3;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #624080;
+}
+
+#errorMessage {
+    margin-top: 12px;
+    color: #C04B68;
+}
+
+.love-gif {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+.message {
+    margin-top: 20px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.message p {
+    margin-bottom: 15px;
+}
+
+.typing-title,
+.typing-message {
+    display: inline;
+}
+
+.typing-title {
+    white-space: nowrap;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+.next-button,
+.previous-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #7952A3;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    transition: background 0.3s ease;
+}
+
+.next-button:hover,
+.previous-button:hover {
+    background: #624080;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+        background-attachment: scroll;
+    }
+
+    .letter-content {
+        padding: 25px 20px;
+    }
+
+    .love-gif {
+        max-width: 230px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .message {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}

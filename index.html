@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#B9A1D5">
+    <meta name="description" content="A little monthsary message made with love.">
+
+    <title>Happy Monthsary ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="letter-content">
+
+        <div class="lock-container" id="lockScreen">
+            <h1>My Little Letter ♡</h1>
+
+            <p>Enter the password to open your letter.</p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter password"
+            >
+
+            <button onclick="unlockLetter()">Unlock ♡</button>
+
+            <p id="errorMessage"></p>
+        </div>
+
+        <section id="letterContent" hidden>
+
+            <img
+                src="Cat Love GIF by NGcorpvtc.gif"
+                alt="Cute cat love animation"
+                class="love-gif"
+            >
+
+            <h1>
+                <span class="typing-title" data-text="Happy Monthsary Adii! ♡"></span>
+            </h1>
+
+            <div class="message">
+                <p>
+                    <span class="typing-message" data-text="lablabbbsomuch ka ni mee always."></span>
+                </p>
+
+                <p>
+                    <span class="typing-message" data-text="Permi hi meee na hihidlaw haim and just by talking to you 
+                    i feel so much happy ngan na wawara dayon tak butlaw."></span>
+                </p>
+
+            </div>
+
+            <nav class="page-navigation" aria-label="Page navigation">
+                <a href="kisses.html" class="next-button" aria-label="Next page">
+                    &gt;
+                </a>
+            </nav>
+
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

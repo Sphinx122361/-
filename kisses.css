@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: url("./purple-background.png") center / cover no-repeat fixed;
+    font-family: 'Playfair Display', serif;
+}
+
+.letter-content {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.love-gif {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+}
+
+.letter-content h1 {
+    color: #7952A3;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.message {
+    color: #81758E;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.message p {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.typing-title,
+.typing-message {
+    display: inline;
+}
+
+.typing-title {
+    white-space: nowrap;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.previous-button,
+.next-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    background: #7952A3;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+.previous-button:hover {
+    background: #624080;
+    transform: translateX(-5px);
+}
+
+.next-button:hover {
+    background: #624080;
+    transform: translateX(5px);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+        background-attachment: scroll;
+    }
+
+    .letter-content {
+        padding: 25px 20px;
+    }
+
+    .love-gif {
+        max-width: 230px;
+    }
+
+    .letter-content h1 {
+        font-size: 24px;
+    }
+
+    .message {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}

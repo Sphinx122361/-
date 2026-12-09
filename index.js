@@ -69,7 +69,7 @@ function unlockLetter() {
         startTyping();
 
     } else {
-        errorMessage.textContent = "Incorrect password. Try again! ♡";
+        errorMessage.textContent = "Mali nim password adii♡";
     }
 }
 
